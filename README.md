@@ -16,6 +16,11 @@
   <a href="README.es.md">🇪🇸 Leer en español</a>
 </p>
 
+> [!WARNING]
+> **We will never ask you to paste commands into PowerShell or a terminal.** Fake accounts have posted malware like that in
+> our GitHub comments: ignore it and do not run anything. Our downloads are only here on our GitHub and on
+> [faligame.tv](https://faligame.tv).
+
 ---
 
 ## About the project
